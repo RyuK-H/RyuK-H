@@ -1,9 +1,9 @@
 {
   "founded": "2026-06-12",
   "runStart": "2026-12-12",
-  "lastDate": "2026-12-11",
-  "hp": 100,
+  "lastDate": "2026-12-12",
+  "hp": 90,
   "runs": 14,
   "best": 56,
-  "fellYesterday": true
+  "fellYesterday": false
 }
